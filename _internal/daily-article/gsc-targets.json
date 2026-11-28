@@ -67,7 +67,8 @@
     "position": 9.7,
     "tag": "Personal Injury",
     "score": 6,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-11-28"
   },
   {
     "query": "buying & selling property in south florida as a foreign buyer",
