@@ -1,110 +1,74 @@
 [
   {
-    "query": "deed transfer attorney oviedo",
-    "impressions": 15,
+    "query": "belle glade car accident lawyer",
+    "impressions": 42,
     "clicks": 0,
-    "position": 7,
-    "tag": "Real Estate",
-    "score": 10,
-    "used": true,
-    "targetedOn": "2026-11-23"
+    "position": 13.5,
+    "tag": "Personal Injury",
+    "score": 15,
+    "used": false
   },
   {
-    "query": "how much is a summary",
-    "impressions": 16,
+    "query": "car accident attorney homestead",
+    "impressions": 11,
     "clicks": 0,
-    "position": 8.4,
-    "tag": "Estate Planning",
-    "score": 10,
-    "used": true,
-    "targetedOn": "2026-11-24"
-  },
-  {
-    "query": "how much will",
-    "impressions": 13,
-    "clicks": 0,
-    "position": 5.2,
-    "tag": "Estate Planning",
-    "score": 10,
-    "used": true,
-    "targetedOn": "2026-11-25"
-  },
-  {
-    "query": "celebration estate planning attorney",
-    "impressions": 15,
-    "clicks": 0,
-    "position": 10.1,
-    "tag": "Estate Planning",
-    "score": 8,
-    "used": false,
-    "skipped": true,
-    "skippedReason": "near-duplicate of \"estate planning attorney sarasota\""
-  },
-  {
-    "query": "florida llc kit",
-    "impressions": 19,
-    "clicks": 0,
-    "position": 11.7,
-    "tag": "Estate Planning",
-    "score": 8,
-    "used": true,
-    "targetedOn": "2026-11-26"
-  },
-  {
-    "query": "lake placid auto accident attorney",
-    "impressions": 22,
-    "clicks": 0,
-    "position": 13.9,
+    "position": 8.2,
     "tag": "Personal Injury",
     "score": 7,
-    "used": true,
-    "targetedOn": "2026-11-27"
+    "used": false
   },
   {
-    "query": "18 wheeler accident lawyer marianna",
-    "impressions": 12,
-    "clicks": 0,
-    "position": 9.7,
-    "tag": "Personal Injury",
-    "score": 6,
-    "used": true,
-    "targetedOn": "2026-11-28"
-  },
-  {
-    "query": "buying & selling property in south florida as a foreign buyer",
-    "impressions": 8,
-    "clicks": 0,
-    "position": 5.9,
-    "tag": "International & Cross-Border",
-    "score": 6,
-    "used": true,
-    "targetedOn": "2026-11-29"
-  },
-  {
-    "query": "collier county medicaid planning lawyers",
+    "query": "juno beach rideshare accidents",
     "impressions": 17,
     "clicks": 0,
-    "position": 14.1,
+    "position": 12.5,
+    "tag": "Estate Planning",
+    "score": 7,
+    "used": false
+  },
+  {
+    "query": "lake placid auto accident lawyer",
+    "impressions": 20,
+    "clicks": 0,
+    "position": 13.3,
+    "tag": "Personal Injury",
+    "score": 7,
+    "used": false
+  },
+  {
+    "query": "elder lawyer osprey",
+    "impressions": 17,
+    "clicks": 0,
+    "position": 13.5,
+    "tag": "Elder Law",
+    "score": 6,
+    "used": false
+  },
+  {
+    "query": "how much does a medicaid lawyer cost",
+    "impressions": 15,
+    "clicks": 0,
+    "position": 13.2,
     "tag": "Elder Law",
     "score": 6,
     "used": false
   },
   {
     "query": "lady bird deed attorney altamonte springs",
-    "impressions": 17,
+    "impressions": 18,
     "clicks": 0,
-    "position": 13.8,
+    "position": 13.6,
     "tag": "Real Estate",
     "score": 6,
     "used": false
   },
   {
-    "query": "lake placid auto accident lawyer",
-    "impressions": 17,
+    "query": "accident lawyer homestead",
+    "impressions": 11,
     "clicks": 0,
-    "position": 13.4,
+    "position": 11.5,
     "tag": "Personal Injury",
-    "score": 6,
+    "score": 5,
     "used": false
   },
   {
@@ -118,10 +82,28 @@
   },
   {
     "query": "car accident lawyers in poinciana fl",
-    "impressions": 13,
+    "impressions": 14,
     "clicks": 0,
-    "position": 12.5,
+    "position": 13.2,
     "tag": "Personal Injury",
+    "score": 5,
+    "used": false
+  },
+  {
+    "query": "celebration probate attorney",
+    "impressions": 12,
+    "clicks": 0,
+    "position": 12.4,
+    "tag": "Probate",
+    "score": 5,
+    "used": false
+  },
+  {
+    "query": "collier county medicaid planning lawyers",
+    "impressions": 19,
+    "clicks": 0,
+    "position": 15.7,
+    "tag": "Elder Law",
     "score": 5,
     "used": false
   },
@@ -153,6 +135,15 @@
     "used": false
   },
   {
+    "query": "estate planning attorney casselberry",
+    "impressions": 10,
+    "clicks": 0,
+    "position": 10.8,
+    "tag": "Estate Planning",
+    "score": 5,
+    "used": false
+  },
+  {
     "query": "estate planning preparation englewood fl",
     "impressions": 9,
     "clicks": 0,
@@ -180,11 +171,29 @@
     "used": false
   },
   {
-    "query": "juno beach rideshare accidents",
+    "query": "hendry county probate attorney",
+    "impressions": 17,
+    "clicks": 0,
+    "position": 14.6,
+    "tag": "Probate",
+    "score": 5,
+    "used": false
+  },
+  {
+    "query": "homestead trucking accident lawyer",
     "impressions": 13,
     "clicks": 0,
-    "position": 12.2,
-    "tag": "Estate Planning",
+    "position": 12.6,
+    "tag": "Personal Injury",
+    "score": 5,
+    "used": false
+  },
+  {
+    "query": "injury lawyer homestead",
+    "impressions": 9,
+    "clicks": 0,
+    "position": 9.7,
+    "tag": "Personal Injury",
     "score": 5,
     "used": false
   },
@@ -207,10 +216,10 @@
     "used": false
   },
   {
-    "query": "belle glade slip and fall lawyer",
-    "impressions": 9,
+    "query": "beverly beach personal injury lawyer",
+    "impressions": 12,
     "clicks": 0,
-    "position": 11.3,
+    "position": 14.4,
     "tag": "Personal Injury",
     "score": 4,
     "used": false
@@ -220,6 +229,15 @@
     "impressions": 8,
     "clicks": 0,
     "position": 10.3,
+    "tag": "Personal Injury",
+    "score": 4,
+    "used": false
+  },
+  {
+    "query": "car accident lawyer homestead",
+    "impressions": 19,
+    "clicks": 0,
+    "position": 16.9,
     "tag": "Personal Injury",
     "score": 4,
     "used": false
@@ -239,24 +257,6 @@
     "clicks": 0,
     "position": 13.1,
     "tag": "Elder Law",
-    "score": 4,
-    "used": false
-  },
-  {
-    "query": "elder lawyer osprey",
-    "impressions": 11,
-    "clicks": 0,
-    "position": 13.3,
-    "tag": "Elder Law",
-    "score": 4,
-    "used": false
-  },
-  {
-    "query": "estate planning attorney casselberry",
-    "impressions": 9,
-    "clicks": 0,
-    "position": 10.7,
-    "tag": "Estate Planning",
     "score": 4,
     "used": false
   },
@@ -288,6 +288,15 @@
     "used": false
   },
   {
+    "query": "grant-valkaria personal injury lawyer",
+    "impressions": 8,
+    "clicks": 0,
+    "position": 10.9,
+    "tag": "Personal Injury",
+    "score": 4,
+    "used": false
+  },
+  {
     "query": "greenacres policy advocate",
     "impressions": 10,
     "clicks": 0,
@@ -306,29 +315,20 @@
     "used": false
   },
   {
-    "query": "hendry county probate attorney",
-    "impressions": 15,
-    "clicks": 0,
-    "position": 14.9,
-    "tag": "Probate",
-    "score": 4,
-    "used": false
-  },
-  {
-    "query": "how much does a medicaid lawyer cost",
-    "impressions": 12,
-    "clicks": 0,
-    "position": 13.8,
-    "tag": "Elder Law",
-    "score": 4,
-    "used": false
-  },
-  {
     "query": "indialantic auto lawyer",
     "impressions": 8,
     "clicks": 0,
     "position": 10.9,
     "tag": "Estate Planning",
+    "score": 4,
+    "used": false
+  },
+  {
+    "query": "juno beach slip and fall accidents",
+    "impressions": 16,
+    "clicks": 0,
+    "position": 15.8,
+    "tag": "Personal Injury",
     "score": 4,
     "used": false
   },
@@ -360,13 +360,46 @@
     "used": false
   },
   {
-    "query": "beverly beach personal injury lawyer",
-    "impressions": 11,
-    "clicks": 0,
-    "position": 14.8,
-    "tag": "Personal Injury",
-    "score": 3,
-    "used": false
+    "query": "deed transfer attorney oviedo",
+    "used": true,
+    "targetedOn": "2026-11-23"
+  },
+  {
+    "query": "how much is a summary",
+    "used": true,
+    "targetedOn": "2026-11-24"
+  },
+  {
+    "query": "how much will",
+    "used": true,
+    "targetedOn": "2026-11-25"
+  },
+  {
+    "query": "celebration estate planning attorney",
+    "used": false,
+    "targetedOn": null,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"estate planning attorney sarasota\""
+  },
+  {
+    "query": "florida llc kit",
+    "used": true,
+    "targetedOn": "2026-11-26"
+  },
+  {
+    "query": "lake placid auto accident attorney",
+    "used": true,
+    "targetedOn": "2026-11-27"
+  },
+  {
+    "query": "18 wheeler accident lawyer marianna",
+    "used": true,
+    "targetedOn": "2026-11-28"
+  },
+  {
+    "query": "buying & selling property in south florida as a foreign buyer",
+    "used": true,
+    "targetedOn": "2026-11-29"
   },
   {
     "query": "health care surrogate attorney lake mary",
