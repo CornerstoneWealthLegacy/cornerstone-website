@@ -6,7 +6,9 @@
     "position": 13.5,
     "tag": "Personal Injury",
     "score": 15,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"car accident lawyer\""
   },
   {
     "query": "car accident attorney homestead",
@@ -15,7 +17,9 @@
     "position": 8.2,
     "tag": "Personal Injury",
     "score": 7,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"carrollwood car accident attorney\""
   },
   {
     "query": "juno beach rideshare accidents",
@@ -24,7 +28,8 @@
     "position": 12.5,
     "tag": "Estate Planning",
     "score": 7,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-11-30"
   },
   {
     "query": "lake placid auto accident lawyer",
