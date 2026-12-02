@@ -38,7 +38,9 @@
     "position": 13.3,
     "tag": "Personal Injury",
     "score": 7,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"lake placid auto accident attorney\""
   },
   {
     "query": "elder lawyer osprey",
@@ -47,7 +49,8 @@
     "position": 13.5,
     "tag": "Elder Law",
     "score": 6,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-02"
   },
   {
     "query": "how much does a medicaid lawyer cost",
