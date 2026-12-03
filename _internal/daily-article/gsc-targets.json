@@ -59,7 +59,9 @@
     "position": 13.2,
     "tag": "Elder Law",
     "score": 6,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"how much does a medicaid planner cost\""
   },
   {
     "query": "lady bird deed attorney altamonte springs",
@@ -68,7 +70,9 @@
     "position": 13.6,
     "tag": "Real Estate",
     "score": 6,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"lady bird deed attorney\""
   },
   {
     "query": "accident lawyer homestead",
@@ -77,7 +81,8 @@
     "position": 11.5,
     "tag": "Personal Injury",
     "score": 5,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-03"
   },
   {
     "query": "belle glade accident attorney",
