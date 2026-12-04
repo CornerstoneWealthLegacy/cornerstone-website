@@ -91,7 +91,9 @@
     "position": 12.8,
     "tag": "Personal Injury",
     "score": 5,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"belle glade injury attorney\""
   },
   {
     "query": "car accident lawyers in poinciana fl",
@@ -100,7 +102,8 @@
     "position": 13.2,
     "tag": "Personal Injury",
     "score": 5,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-04"
   },
   {
     "query": "celebration probate attorney",
