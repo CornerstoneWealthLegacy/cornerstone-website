@@ -112,7 +112,8 @@
     "position": 12.4,
     "tag": "Probate",
     "score": 5,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-05"
   },
   {
     "query": "collier county medicaid planning lawyers",
