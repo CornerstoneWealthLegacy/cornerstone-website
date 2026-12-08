@@ -6,9 +6,10 @@
 const FIREBASE_WEB_API_KEY = 'AIzaSyDu2Fs6akMU2wvfyTTvPXVahQIO2z8o3ek';
 
 // ── Model config ──────────────────────────────────────────────────────────────
-// claude-sonnet-4-5: fast (3-8s), cost-efficient, fully capable for structured legal review.
+// claude-sonnet-5-5: fast, cost-efficient, fully capable for structured legal review.
+// (claude-sonnet-4-5 was retired by Anthropic on 11/30/2026.)
 // Update this string when Anthropic releases a newer Sonnet version with a later training cutoff.
-const REVIEW_MODEL = 'claude-sonnet-4-5';
+const REVIEW_MODEL = 'claude-sonnet-5-5';
 
 // ── System prompt — comprehensive Florida & federal estate planning law ────────
 // Intentionally verbose: more statute coverage = better issue detection.
