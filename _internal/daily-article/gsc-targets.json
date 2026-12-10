@@ -37,7 +37,9 @@
     "position": 14.7,
     "tag": "Personal Injury",
     "score": 7,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"car accident attorney homestead\""
   },
   {
     "query": "hendry county probate attorney",
@@ -46,7 +48,8 @@
     "position": 14.6,
     "tag": "Probate",
     "score": 7,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-10"
   },
   {
     "query": "injury lawyer homestead",
