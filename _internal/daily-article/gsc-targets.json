@@ -58,7 +58,9 @@
     "position": 9.5,
     "tag": "Personal Injury",
     "score": 7,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"injury lawyer\""
   },
   {
     "query": "altamonte springs medicaid planning",
@@ -67,7 +69,9 @@
     "position": 8.8,
     "tag": "Elder Law",
     "score": 6,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"altamonte springs medicaid planning attorney\""
   },
   {
     "query": "altamonte springs medicaid planning attorneys",
@@ -76,7 +80,9 @@
     "position": 12.5,
     "tag": "Elder Law",
     "score": 6,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"bonita springs medicaid planning attorneys\""
   },
   {
     "query": "can i make my will entirely online without printing anything or visiting a notary",
@@ -85,7 +91,8 @@
     "position": 5,
     "tag": "Estate Planning",
     "score": 6,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-11"
   },
   {
     "query": "estate planning cooper city fl",
