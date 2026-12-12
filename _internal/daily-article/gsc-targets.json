@@ -101,7 +101,8 @@
     "position": 13.5,
     "tag": "Estate Planning",
     "score": 6,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-12"
   },
   {
     "query": "juno beach slip and fall accidents",
