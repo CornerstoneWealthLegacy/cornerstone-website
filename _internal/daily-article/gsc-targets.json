@@ -111,7 +111,8 @@
     "position": 14.3,
     "tag": "Personal Injury",
     "score": 6,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-13"
   },
   {
     "query": "\"(855) 353-3734\" trusted elder law & asset protection",
