@@ -121,7 +121,8 @@
     "position": 19.6,
     "tag": "Elder Law",
     "score": 5,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-14"
   },
   {
     "query": "does a lady bird deed have to be recorded",
