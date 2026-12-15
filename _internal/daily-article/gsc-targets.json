@@ -6,7 +6,8 @@
     "position": 18.8,
     "tag": "Estate Planning",
     "score": 61,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-15"
   },
   {
     "query": "what can i do at 18",
