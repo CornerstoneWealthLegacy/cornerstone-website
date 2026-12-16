@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "slug": "articles/focus-what-can-i-do-at-18-2026-12-16",
+      "file": "articles/focus-what-can-i-do-at-18-2026-12-16.html",
+      "title": "What Can I Do at 18 in Florida: Legal & Estate Guide",
+      "tag": "Estate Planning",
+      "category": "What Can I Do At 18",
+      "blurb": "A clear Florida-law guide to what turning 18 really means, from signing a will to naming a health care surrogate and power of attorney.",
+      "image": "images/og/florida-estate-planning-checklist.jpg",
+      "date": "2026-12-16",
+      "prettyDate": "December 16, 2026"
+    },
+    {
       "slug": "articles/focus-anonymous-land-trust-2026-12-15",
       "file": "articles/focus-anonymous-land-trust-2026-12-15.html",
       "title": "Anonymous Land Trust in Florida: What It Really Hides",
