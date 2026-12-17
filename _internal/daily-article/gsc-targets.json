@@ -26,7 +26,8 @@
     "position": 6.6,
     "tag": "Estate Planning",
     "score": 10,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-17"
   },
   {
     "query": "how long does probate take",
