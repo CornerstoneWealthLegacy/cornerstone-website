@@ -36,7 +36,8 @@
     "position": 5.9,
     "tag": "Probate",
     "score": 7,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-18"
   },
   {
     "query": "how much does it cost to file a will in florida",
