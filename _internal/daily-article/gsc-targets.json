@@ -46,7 +46,9 @@
     "position": 13.3,
     "tag": "Estate Planning",
     "score": 7,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"how much does it cost to set up a trust in florida\""
   },
   {
     "query": "altamonte springs medicaid planning lawyers",
@@ -55,7 +57,9 @@
     "position": 12.3,
     "tag": "Elder Law",
     "score": 6,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"altamonte springs medicaid planning\""
   },
   {
     "query": "are online wills legal in florida",
@@ -64,7 +68,8 @@
     "position": 9.1,
     "tag": "Estate Planning",
     "score": 6,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-19"
   },
   {
     "query": "car accident attorney",
