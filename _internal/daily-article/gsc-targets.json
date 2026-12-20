@@ -78,7 +78,9 @@
     "position": 16,
     "tag": "Personal Injury",
     "score": 6,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"car accident attorney homestead\""
   },
   {
     "query": "estate planning preparation englewood fl",
@@ -87,7 +89,8 @@
     "position": 5.8,
     "tag": "Estate Planning",
     "score": 6,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-20"
   },
   {
     "query": "how much will a",
