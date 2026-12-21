@@ -1,121 +1,181 @@
 [
   {
-    "query": "anonymous land trust",
-    "impressions": 587,
-    "clicks": 0,
-    "position": 18.8,
-    "tag": "Estate Planning",
-    "score": 61,
-    "used": true,
-    "targetedOn": "2026-12-15"
-  },
-  {
-    "query": "what can i do at 18",
-    "impressions": 73,
+    "query": "living trust cost",
+    "impressions": 34,
     "clicks": 1,
-    "position": 6.6,
+    "position": 5.3,
     "tag": "Estate Planning",
-    "score": 50,
-    "used": true,
-    "targetedOn": "2026-12-16"
+    "score": 25,
+    "used": false
   },
   {
-    "query": "horseshoe beach hurricane lawyer",
-    "impressions": 14,
+    "query": "flat fee probate in citrus county",
+    "impressions": 16,
     "clicks": 0,
-    "position": 6.6,
-    "tag": "Estate Planning",
-    "score": 10,
-    "used": true,
-    "targetedOn": "2026-12-17"
-  },
-  {
-    "query": "how long does probate take",
-    "impressions": 10,
-    "clicks": 0,
-    "position": 5.9,
+    "position": 9.6,
     "tag": "Probate",
-    "score": 7,
-    "used": true,
-    "targetedOn": "2026-12-18"
+    "score": 9,
+    "used": false
   },
   {
-    "query": "how much does it cost to file a will in florida",
+    "query": "estate planning preparation apollo beach",
+    "impressions": 19,
+    "clicks": 0,
+    "position": 12.4,
+    "tag": "Estate Planning",
+    "score": 8,
+    "used": false
+  },
+  {
+    "query": "flat fee probate citrus county",
     "impressions": 18,
     "clicks": 0,
-    "position": 13.3,
-    "tag": "Estate Planning",
-    "score": 7,
-    "used": false,
-    "skipped": true,
-    "skippedReason": "near-duplicate of \"how much does it cost to set up a trust in florida\""
+    "position": 11.4,
+    "tag": "Probate",
+    "score": 8,
+    "used": false
   },
   {
-    "query": "altamonte springs medicaid planning lawyers",
-    "impressions": 15,
+    "query": "homestead car accident attorney",
+    "impressions": 18,
     "clicks": 0,
-    "position": 12.3,
-    "tag": "Elder Law",
-    "score": 6,
-    "used": false,
-    "skipped": true,
-    "skippedReason": "near-duplicate of \"altamonte springs medicaid planning\""
-  },
-  {
-    "query": "are online wills legal in florida",
-    "impressions": 10,
-    "clicks": 0,
-    "position": 9.1,
-    "tag": "Estate Planning",
-    "score": 6,
-    "used": true,
-    "targetedOn": "2026-12-19"
-  },
-  {
-    "query": "car accident attorney",
-    "impressions": 26,
-    "clicks": 0,
-    "position": 16,
+    "position": 12.2,
     "tag": "Personal Injury",
-    "score": 6,
-    "used": false,
-    "skipped": true,
-    "skippedReason": "near-duplicate of \"car accident attorney homestead\""
+    "score": 8,
+    "used": false
   },
   {
-    "query": "estate planning preparation englewood fl",
-    "impressions": 8,
+    "query": "how much does a last will and testament cost",
+    "impressions": 19,
     "clicks": 0,
-    "position": 5.8,
+    "position": 12.1,
     "tag": "Estate Planning",
-    "score": 6,
-    "used": true,
-    "targetedOn": "2026-12-20"
+    "score": 8,
+    "used": false
+  },
+  {
+    "query": "how much does a living trust cost",
+    "impressions": 18,
+    "clicks": 0,
+    "position": 11.7,
+    "tag": "Estate Planning",
+    "score": 8,
+    "used": false
+  },
+  {
+    "query": "can foreigners buy property in florida",
+    "impressions": 11,
+    "clicks": 0,
+    "position": 7.5,
+    "tag": "Real Estate",
+    "score": 7,
+    "used": false
   },
   {
     "query": "how much will a",
-    "impressions": 8,
+    "impressions": 9,
     "clicks": 0,
-    "position": 5,
+    "position": 4.8,
+    "tag": "Estate Planning",
+    "score": 7,
+    "used": false
+  },
+  {
+    "query": "indialantic lyft accident lawyer",
+    "impressions": 12,
+    "clicks": 0,
+    "position": 9.5,
+    "tag": "Personal Injury",
+    "score": 7,
+    "used": false
+  },
+  {
+    "query": "accident attorney 33405",
+    "impressions": 9,
+    "clicks": 0,
+    "position": 6.1,
+    "tag": "Personal Injury",
+    "score": 6,
+    "used": false
+  },
+  {
+    "query": "coconut creek hurricane lawyer",
+    "impressions": 14,
+    "clicks": 0,
+    "position": 11.6,
     "tag": "Estate Planning",
     "score": 6,
     "used": false
   },
   {
-    "query": "can foreigners buy property in florida",
-    "impressions": 8,
+    "query": "cost of lady bird deed in florida",
+    "impressions": 10,
     "clicks": 0,
-    "position": 9.1,
+    "position": 7.9,
     "tag": "Real Estate",
+    "score": 6,
+    "used": false
+  },
+  {
+    "query": "estate planning for business owners broward",
+    "impressions": 33,
+    "clicks": 0,
+    "position": 17.5,
+    "tag": "Estate Planning",
+    "score": 6,
+    "used": false
+  },
+  {
+    "query": "injury law attorney near me",
+    "impressions": 10,
+    "clicks": 0,
+    "position": 9,
+    "tag": "Personal Injury",
+    "score": 6,
+    "used": false
+  },
+  {
+    "query": "altamonte springs medicaid planning law firm",
+    "impressions": 16,
+    "clicks": 0,
+    "position": 14.8,
+    "tag": "Elder Law",
+    "score": 5,
+    "used": false
+  },
+  {
+    "query": "attorney law personal injury",
+    "impressions": 9,
+    "clicks": 0,
+    "position": 10.2,
+    "tag": "Personal Injury",
+    "score": 5,
+    "used": false
+  },
+  {
+    "query": "blue mountain accident attorney",
+    "impressions": 13,
+    "clicks": 0,
+    "position": 12.3,
+    "tag": "Personal Injury",
     "score": 5,
     "used": false
   },
   {
     "query": "closing attorney casselberry",
-    "impressions": 12,
+    "impressions": 13,
     "clicks": 0,
-    "position": 12.5,
+    "position": 12.2,
     "tag": "Real Estate",
+    "score": 5,
+    "used": false
+  },
+  {
+    "query": "court-appointed guardian process indian river county",
+    "impressions": 11,
+    "clicks": 0,
+    "position": 11.6,
+    "tag": "Estate Planning",
     "score": 5,
     "used": false
   },
@@ -129,6 +189,15 @@
     "used": false
   },
   {
+    "query": "east naples car accident lawsuit",
+    "impressions": 20,
+    "clicks": 0,
+    "position": 15.9,
+    "tag": "Personal Injury",
+    "score": 5,
+    "used": false
+  },
+  {
     "query": "elder attorney osprey",
     "impressions": 12,
     "clicks": 0,
@@ -138,37 +207,10 @@
     "used": false
   },
   {
-    "query": "estate planning for business owners broward",
-    "impressions": 31,
-    "clicks": 0,
-    "position": 17.9,
-    "tag": "Estate Planning",
-    "score": 5,
-    "used": false
-  },
-  {
-    "query": "estate planning preparation apollo beach",
-    "impressions": 14,
-    "clicks": 0,
-    "position": 13.6,
-    "tag": "Estate Planning",
-    "score": 5,
-    "used": false
-  },
-  {
-    "query": "flat fee probate citrus county",
-    "impressions": 13,
-    "clicks": 0,
-    "position": 13.2,
-    "tag": "Probate",
-    "score": 5,
-    "used": false
-  },
-  {
-    "query": "flat fee probate in citrus county",
+    "query": "florida rules probate procedure indian river county",
     "impressions": 11,
     "clicks": 0,
-    "position": 12.2,
+    "position": 12.1,
     "tag": "Probate",
     "score": 5,
     "used": false
@@ -192,20 +234,29 @@
     "used": false
   },
   {
-    "query": "homestead car accident attorney",
-    "impressions": 14,
+    "query": "guardianship laws indian river county",
+    "impressions": 9,
     "clicks": 0,
-    "position": 13,
-    "tag": "Personal Injury",
+    "position": 10.1,
+    "tag": "Elder Law",
     "score": 5,
     "used": false
   },
   {
-    "query": "indialantic lyft accident lawyer",
-    "impressions": 10,
+    "query": "guardianship planning indian river county",
+    "impressions": 8,
     "clicks": 0,
-    "position": 10.1,
-    "tag": "Personal Injury",
+    "position": 8.9,
+    "tag": "Elder Law",
+    "score": 5,
+    "used": false
+  },
+  {
+    "query": "indian springs uninsured motorist lawyer",
+    "impressions": 8,
+    "clicks": 0,
+    "position": 9,
+    "tag": "Estate Planning",
     "score": 5,
     "used": false
   },
@@ -219,47 +270,11 @@
     "used": false
   },
   {
-    "query": "lady bird deed lawyer miami",
-    "impressions": 18,
-    "clicks": 0,
-    "position": 15,
-    "tag": "Real Estate",
-    "score": 5,
-    "used": false
-  },
-  {
     "query": "abogado accidente construcción high springs florida",
     "impressions": 9,
     "clicks": 0,
     "position": 11.6,
     "tag": "Estate Planning",
-    "score": 4,
-    "used": false
-  },
-  {
-    "query": "altamonte springs medicaid planning law firm",
-    "impressions": 15,
-    "clicks": 0,
-    "position": 15.5,
-    "tag": "Elder Law",
-    "score": 4,
-    "used": false
-  },
-  {
-    "query": "attorney law personal injury",
-    "impressions": 8,
-    "clicks": 0,
-    "position": 10.1,
-    "tag": "Personal Injury",
-    "score": 4,
-    "used": false
-  },
-  {
-    "query": "blue mountain accident attorney",
-    "impressions": 11,
-    "clicks": 0,
-    "position": 13.4,
-    "tag": "Personal Injury",
     "score": 4,
     "used": false
   },
@@ -273,17 +288,8 @@
     "used": false
   },
   {
-    "query": "condominium law lawyer cooper city, fl",
-    "impressions": 8,
-    "clicks": 0,
-    "position": 9.4,
-    "tag": "Estate Planning",
-    "score": 4,
-    "used": false
-  },
-  {
-    "query": "court-appointed guardian process indian river county",
-    "impressions": 10,
+    "query": "charitable remainder trust florida",
+    "impressions": 9,
     "clicks": 0,
     "position": 12.1,
     "tag": "Estate Planning",
@@ -291,11 +297,11 @@
     "used": false
   },
   {
-    "query": "east naples car accident lawsuit",
-    "impressions": 17,
+    "query": "condominium law lawyer cooper city, fl",
+    "impressions": 8,
     "clicks": 0,
-    "position": 15.9,
-    "tag": "Personal Injury",
+    "position": 9.4,
+    "tag": "Estate Planning",
     "score": 4,
     "used": false
   },
@@ -319,10 +325,19 @@
   },
   {
     "query": "estate planning attorney casselberry",
-    "impressions": 9,
+    "impressions": 11,
     "clicks": 0,
-    "position": 11.4,
+    "position": 12.6,
     "tag": "Estate Planning",
+    "score": 4,
+    "used": false
+  },
+  {
+    "query": "flat fee probate citrus springs",
+    "impressions": 10,
+    "clicks": 0,
+    "position": 13.6,
+    "tag": "Probate",
     "score": 4,
     "used": false
   },
@@ -331,15 +346,6 @@
     "impressions": 10,
     "clicks": 0,
     "position": 12.2,
-    "tag": "Probate",
-    "score": 4,
-    "used": false
-  },
-  {
-    "query": "florida rules probate procedure indian river county",
-    "impressions": 10,
-    "clicks": 0,
-    "position": 11.7,
     "tag": "Probate",
     "score": 4,
     "used": false
@@ -354,22 +360,55 @@
     "used": false
   },
   {
-    "query": "greenacres policy advocate",
-    "impressions": 10,
-    "clicks": 0,
-    "position": 11.8,
-    "tag": "Estate Planning",
-    "score": 4,
-    "used": false
+    "query": "anonymous land trust",
+    "used": true,
+    "targetedOn": "2026-12-15"
   },
   {
-    "query": "guardianship court palm beach county",
-    "impressions": 14,
-    "clicks": 0,
-    "position": 15.6,
-    "tag": "Elder Law",
-    "score": 4,
-    "used": false
+    "query": "what can i do at 18",
+    "used": true,
+    "targetedOn": "2026-12-16"
+  },
+  {
+    "query": "horseshoe beach hurricane lawyer",
+    "used": true,
+    "targetedOn": "2026-12-17"
+  },
+  {
+    "query": "how long does probate take",
+    "used": true,
+    "targetedOn": "2026-12-18"
+  },
+  {
+    "query": "how much does it cost to file a will in florida",
+    "used": false,
+    "targetedOn": null,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"how much does it cost to set up a trust in florida\""
+  },
+  {
+    "query": "altamonte springs medicaid planning lawyers",
+    "used": false,
+    "targetedOn": null,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"altamonte springs medicaid planning\""
+  },
+  {
+    "query": "are online wills legal in florida",
+    "used": true,
+    "targetedOn": "2026-12-19"
+  },
+  {
+    "query": "car accident attorney",
+    "used": false,
+    "targetedOn": null,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"car accident attorney homestead\""
+  },
+  {
+    "query": "estate planning preparation englewood fl",
+    "used": true,
+    "targetedOn": "2026-12-20"
   },
   {
     "query": "how do florida estate planning attorneys compare with online will services for homeowners with minor children?",
