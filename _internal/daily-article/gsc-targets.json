@@ -6,7 +6,8 @@
     "position": 5.3,
     "tag": "Estate Planning",
     "score": 25,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-21"
   },
   {
     "query": "flat fee probate in citrus county",
