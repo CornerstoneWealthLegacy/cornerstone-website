@@ -16,7 +16,8 @@
     "position": 9.6,
     "tag": "Probate",
     "score": 9,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-22"
   },
   {
     "query": "estate planning preparation apollo beach",
