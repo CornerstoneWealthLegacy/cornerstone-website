@@ -36,7 +36,9 @@
     "position": 11.4,
     "tag": "Probate",
     "score": 8,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"flat fee probate in citrus county\""
   },
   {
     "query": "homestead car accident attorney",
@@ -45,7 +47,9 @@
     "position": 12.2,
     "tag": "Personal Injury",
     "score": 8,
-    "used": false
+    "used": false,
+    "skipped": true,
+    "skippedReason": "near-duplicate of \"car accident attorney\""
   },
   {
     "query": "how much does a last will and testament cost",
@@ -54,7 +58,8 @@
     "position": 12.1,
     "tag": "Estate Planning",
     "score": 8,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-24"
   },
   {
     "query": "how much does a living trust cost",
