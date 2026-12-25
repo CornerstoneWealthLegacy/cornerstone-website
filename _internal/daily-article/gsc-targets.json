@@ -68,7 +68,8 @@
     "position": 11.7,
     "tag": "Estate Planning",
     "score": 8,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-25"
   },
   {
     "query": "can foreigners buy property in florida",
