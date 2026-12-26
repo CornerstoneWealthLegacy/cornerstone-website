@@ -78,7 +78,8 @@
     "position": 7.5,
     "tag": "Real Estate",
     "score": 7,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-26"
   },
   {
     "query": "how much will a",
