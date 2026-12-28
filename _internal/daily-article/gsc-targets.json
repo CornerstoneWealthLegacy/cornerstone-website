@@ -6,7 +6,8 @@
     "position": 6.2,
     "tag": "Personal Injury",
     "score": 17,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-28"
   },
   {
     "query": "lauderhill hurricane damage lawyer",
