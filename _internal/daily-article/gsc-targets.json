@@ -16,7 +16,8 @@
     "position": 6.8,
     "tag": "Estate Planning",
     "score": 14,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-29"
   },
   {
     "query": "real estate lawyer",
