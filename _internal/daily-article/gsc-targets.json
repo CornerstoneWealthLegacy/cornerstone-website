@@ -36,7 +36,8 @@
     "position": 7.1,
     "tag": "Real Estate",
     "score": 10,
-    "used": false
+    "used": true,
+    "targetedOn": "2026-12-31"
   },
   {
     "query": "buying property in florida as a foreigner",
