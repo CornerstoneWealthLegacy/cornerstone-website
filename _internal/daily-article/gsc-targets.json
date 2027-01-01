@@ -46,7 +46,8 @@
     "position": 7,
     "tag": "Real Estate",
     "score": 9,
-    "used": false
+    "used": true,
+    "targetedOn": "2027-01-01"
   },
   {
     "query": "east naples car accident lawsuit",
